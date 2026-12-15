@@ -234,6 +234,9 @@ body {
   flex-direction: column;
   cursor: pointer;
   gap: 5px;
+  background: none;
+  border: 0;
+  padding: 0;
 }
 
 .hamburger span {
@@ -972,6 +975,11 @@ section {
 }
 
 .modal-close {
+  background: none;
+  border: 0;
+  padding: 0;
+  line-height: 1;
+  font-family: inherit;
   position: absolute;
   top: 20px;
   right: 30px;
@@ -1367,4 +1375,43 @@ section {
     min-width: auto;
     max-width: none;
   }
+}
+/* Acessibilidade */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+.projeto-card:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* Mostra o texto do projeto também ao navegar pelo teclado */
+.projeto-card:focus-visible .projeto-overlay,
+.projeto-card:focus-within .projeto-overlay {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.hero-title .highlight {
+  white-space: nowrap;
 }

@@ -3,40 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tassio - Desenvolvedor Web Full-stack</title>
-  <meta name="description" content="Portfólio de Tassio - Desenvolvedor Web Full-stack com 5 anos de experiência. Especializado em desenvolvimento frontend e backend com tecnologias modernas.">
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://tassioalves.com.br/">
-  <meta property="og:title" content="Tassio - Desenvolvedor Web Full-stack">
-  <meta property="og:description" content="Portfólio de Tassio - Desenvolvedor Web Full-stack com 5 anos de experiência. Especializado em desenvolvimento frontend e backend com tecnologias modernas.">
-  <meta property="og:image" content="https://tassioalves.com.br/images/eu.jpeg">
-  <meta property="og:site_name" content="Tassio - Portfólio">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://tassioalves.com.br/">
-  <meta property="twitter:title" content="Tassio - Desenvolvedor Web Full-stack">
-  <meta property="twitter:description" content="Portfólio de Tassio - Desenvolvedor Web Full-stack com 5 anos de experiência. Especializado em desenvolvimento frontend e backend com tecnologias modernas.">
-  <meta property="twitter:image" content="https://tassioalves.com.br/images/eu.jpeg">
+  <title>Tássio Alves | Desenvolvedor Web Full-stack (Vue, React, Node, Rails)</title>
+  <meta name="description" content="Portfólio de Tássio Alves, desenvolvedor web full-stack com 5 anos de experiência em Vue.js, React, Node.js, Ruby on Rails e Python. Veja projetos e entre em contato.">
+  <meta name="author" content="Tássio Alves">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#13131F">
 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://tassioalves.com.br/">
 
+  <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://tassioalves.com.br/">
+  <meta property="og:site_name" content="Tássio Alves - Portfólio">
+  <meta property="og:title" content="Tássio Alves | Desenvolvedor Web Full-stack">
+  <meta property="og:description" content="Desenvolvedor web full-stack com 5 anos de experiência em Vue.js, React, Node.js, Ruby on Rails e Python. Veja meus projetos.">
+  <meta property="og:image" content="https://tassioalves.com.br/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tássio Alves, Desenvolvedor Web Full-stack">
+  <meta property="profile:first_name" content="Tássio">
+  <meta property="profile:last_name" content="Alves">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://tassioalves.com.br/">
+  <meta name="twitter:title" content="Tássio Alves | Desenvolvedor Web Full-stack">
+  <meta name="twitter:description" content="Desenvolvedor web full-stack com 5 anos de experiência em Vue.js, React, Node.js, Ruby on Rails e Python. Veja meus projetos.">
+  <meta name="twitter:image" content="https://tassioalves.com.br/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Tássio Alves, Desenvolvedor Web Full-stack">
+
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
-  <link rel="shortcut icon" type="image/png" href="images/favicon.png">
+
+  <!-- Dados estruturados (Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://tassioalves.com.br/#person",
+        "name": "Tássio Alves",
+        "url": "https://tassioalves.com.br/",
+        "image": "https://tassioalves.com.br/images/eu.jpeg",
+        "jobTitle": "Desenvolvedor Web Full-stack",
+        "description": "Desenvolvedor web full-stack com 5 anos de experiência em aplicações web e APIs.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Instituto Federal de Mato Grosso do Sul (IFMS) - Campus Coxim"
+        },
+        "knowsAbout": ["JavaScript", "Vue.js", "React", "Node.js", "Ruby on Rails", "Python", "MySQL", "HTML5", "CSS3", "Bootstrap", "jQuery"],
+        "knowsLanguage": ["pt-BR", "en"],
+        "sameAs": [
+          "https://www.linkedin.com/in/tassio-alves-153660186/",
+          "https://github.com/tassioalves"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://tassioalves.com.br/#website",
+        "url": "https://tassioalves.com.br/",
+        "name": "Tássio Alves - Portfólio",
+        "inLanguage": "pt-BR",
+        "author": { "@id": "https://tassioalves.com.br/#person" }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Aplica o tema salvo antes de renderizar (evita "piscar" ao carregar) -->
+  <script>
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');
+  </script>
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="image" href="images/eu.webp" type="image/webp" fetchpriority="high">
 
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Font Awesome carregado sem bloquear a renderização -->
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 </head>
 <body>
   <!-- Navigation -->
-  <nav class="navbar">
+  <header>
+  <nav class="navbar" aria-label="Navegação principal">
     <div class="container">
-      <ul class="nav-menu">
+      <ul class="nav-menu" id="navMenu">
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#educacao">Educação</a></li>
         <li><a href="#habilidades">Habilidades</a></li>
@@ -47,28 +104,31 @@
         <div class="theme-toggle-wrapper">
           <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
             <div class="toggle-track">
-              <i class="fas fa-sun toggle-icon sun-icon"></i>
-              <i class="fas fa-moon toggle-icon moon-icon"></i>
+              <i class="fas fa-sun toggle-icon sun-icon" aria-hidden="true"></i>
+              <i class="fas fa-moon toggle-icon moon-icon" aria-hidden="true"></i>
               <span class="toggle-slider"></span>
             </div>
           </button>
         </div>
-        <div class="hamburger">
+        <button type="button" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
           <span></span>
           <span></span>
           <span></span>
-        </div>
+        </button>
       </div>
     </div>
   </nav>
+  </header>
+
+  <main>
 
   <!-- Hero Section -->
   <section class="hero">
     <div class="container">
       <div class="hero-content">
         <h1 class="hero-title">
-          Oi, sou <span class="highlight">Tassio</span>,<br>
-          Desenvolvedor Web
+          Oi, sou <span class="highlight">Tássio Alves</span>,<br>
+          Desenvolvedor Web Full-stack
         </h1>
         <p class="hero-description">
           Trabalho há 5 anos como Desenvolvedor WEB/API, criando soluções completas do front ao back.
@@ -79,7 +139,7 @@
       </div>
       <div class="hero-image">
         <div class="image-wrapper">
-          <img src="images/eu.jpeg" alt="Tassio">
+          <img src="images/eu.webp" alt="Foto de Tássio Alves, desenvolvedor web full-stack" width="800" height="1200" fetchpriority="high">
         </div>
       </div>
     </div>
@@ -90,7 +150,7 @@
     <div class="container">
       <h2 class="section-title">
         <span class="highlight">
-          <i class="fas fa-user"></i>
+          <i class="fas fa-user" aria-hidden="true"></i>
         </span>
         Sobre Mim
       </h2>
@@ -119,7 +179,7 @@
     <div class="container">
       <h2 class="section-title">
         <span class="highlight">
-          <i class="fas fa-book"></i>
+          <i class="fas fa-book" aria-hidden="true"></i>
         </span>
         Educação
       </h2>
@@ -132,7 +192,7 @@
           </div>
           <div class="timeline-content">
             <div class="timeline-icon">
-              <i class="fas fa-graduation-cap"></i>
+              <i class="fas fa-graduation-cap" aria-hidden="true"></i>
             </div>
             <div class="timeline-info">
               <h3 class="timeline-title">TSI - Tecnólogo em Sistemas para Internet</h3>
@@ -158,7 +218,7 @@
     <div class="container">
       <h2 class="section-title">
         <span class="highlight">
-          <i class="fas fa-tools"></i>
+          <i class="fas fa-tools" aria-hidden="true"></i>
         </span>
         Habilidades
       </h2>
@@ -170,49 +230,49 @@
           <div class="skill-card">
             <h4>HTML5</h4>
             <div class="skill-icon">
-              <img src="icons/html5.svg" alt="HTML5" class="skill-icon-img">
+              <img src="icons/html5.svg" alt="" class="skill-icon-img" loading="lazy">
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>CSS3</h4>
             <div class="skill-icon">
-              <img src="icons/css3.svg" alt="CSS3" class="skill-icon-img">
+              <img src="icons/css3.svg" alt="" class="skill-icon-img" loading="lazy">
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>JavaScript</h4>
             <div class="skill-icon">
-              <img src="icons/javascript.svg" alt="JavaScript" class="skill-icon-img">
+              <img src="icons/javascript.svg" alt="" class="skill-icon-img" loading="lazy">
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>React.js</h4>
             <div class="skill-icon">
-              <i class="fab fa-react"></i>
+              <i class="fab fa-react" aria-hidden="true"></i>
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>Vue.js</h4>
             <div class="skill-icon">
-              <img src="icons/vuejs.svg" alt="Vue.js" class="skill-icon-img">
+              <img src="icons/vuejs.svg" alt="" class="skill-icon-img" loading="lazy">
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>jQuery</h4>
             <div class="skill-icon">
-              <img src="icons/jquery.svg" alt="jQuery" class="skill-icon-img">
+              <img src="icons/jquery.svg" alt="" class="skill-icon-img" loading="lazy">
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>Bootstrap</h4>
             <div class="skill-icon">
-              <img src="icons/bootstrap.svg" alt="Bootstrap" class="skill-icon-img">
+              <img src="icons/bootstrap.svg" alt="" class="skill-icon-img" loading="lazy">
             </div>
             <div class="skill-line"></div>
           </div>
@@ -225,21 +285,21 @@
           <div class="skill-card">
             <h4>Node.js</h4>
             <div class="skill-icon">
-              <i class="fab fa-node-js"></i>
+              <i class="fab fa-node-js" aria-hidden="true"></i>
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>Python</h4>
             <div class="skill-icon">
-              <i class="fab fa-python"></i>
+              <i class="fab fa-python" aria-hidden="true"></i>
             </div>
             <div class="skill-line"></div>
           </div>
           <div class="skill-card">
             <h4>Ruby on Rails</h4>
             <div class="skill-icon">
-              <img src="icons/rails.svg" alt="Ruby on Rails" class="skill-icon-img">
+              <img src="icons/rails.svg" alt="" class="skill-icon-img" loading="lazy">
             </div>
             <div class="skill-line"></div>
           </div>
@@ -253,7 +313,7 @@
     <div class="container">
       <h2 class="section-title">
         <span class="highlight">
-          <i class="fas fa-project-diagram"></i>
+          <i class="fas fa-project-diagram" aria-hidden="true"></i>
         </span>
         Projetos
       </h2>
@@ -263,9 +323,9 @@
       </p>
       
       <div class="projetos-grid">
-        <div class="projeto-card" data-project="1">
+        <div class="projeto-card" data-project="1" tabindex="0" role="button" aria-label="Ver detalhes do projeto Bate Ponto Motorista">
           <div class="projeto-image">
-            <img src="images/bate_ponto_motorista.png" alt="Bate Ponto Motorista">
+            <img src="images/bate_ponto_motorista.webp" alt="Tela do sistema Bate Ponto Motorista, controle de jornada de motoristas" width="1200" height="829" loading="lazy" decoding="async">
             <div class="projeto-overlay">
               <h3>Bate Ponto Motorista</h3>
               <p>Sistema de controle de ponto para motoristas de caminhão, permitindo o registro de jornadas de trabalho em tempo real.</p>
@@ -278,9 +338,9 @@
           </div>
         </div>
 
-        <div class="projeto-card" data-project="2">
+        <div class="projeto-card" data-project="2" tabindex="0" role="button" aria-label="Ver detalhes do projeto Caveo">
           <div class="projeto-image">
-            <img src="images/caveo.png" alt="Caveo">
+            <img src="images/caveo.webp" alt="Plataforma Caveo de gestão contábil e financeira para médicos" width="1200" height="600" loading="lazy" decoding="async">
             <div class="projeto-overlay">
               <h3>Caveo</h3>
               <p>Plataforma financeira completa para gestão contábil médica, oferecendo agendamento de plantões, emissão de notas fiscais e pagamento de tributos.</p>
@@ -294,9 +354,9 @@
           </div>
         </div>
 
-        <div class="projeto-card" data-project="3">
+        <div class="projeto-card" data-project="3" tabindex="0" role="button" aria-label="Ver detalhes do projeto Vordesk">
           <div class="projeto-image">
-            <img src="images/vordesk.png" alt="Vordesk">
+            <img src="images/vordesk.webp" alt="Logo da Vordesk, plataforma de atendimento multicanal" width="512" height="512" loading="lazy" decoding="async">
             <div class="projeto-overlay">
               <h3>Vordesk</h3>
               <p>Plataforma para centralização de canais de atendimento, permitindo gerenciar WhatsApp, Instagram, email e outros canais em um único lugar.</p>
@@ -310,9 +370,9 @@
           </div>
         </div>
 
-        <div class="projeto-card" data-project="4">
+        <div class="projeto-card" data-project="4" tabindex="0" role="button" aria-label="Ver detalhes do projeto Medban">
           <div class="projeto-image">
-            <img src="images/medban.png" alt="Medban">
+            <img src="images/medban.webp" alt="Plataforma Medban de gestão de cirurgias para clínicas médicas" width="1200" height="600" loading="lazy" decoding="async">
             <div class="projeto-overlay">
               <h3>Medban</h3>
               <p>Plataforma web para clínicas médicas gerenciarem cirurgias dos pacientes, oferecendo controle completo do processo cirúrgico.</p>
@@ -330,12 +390,12 @@
   </section>
 
   <!-- Modal -->
-  <div id="projectModal" class="modal">
+  <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-content">
-      <span class="modal-close">&times;</span>
+      <button type="button" class="modal-close" aria-label="Fechar">&times;</button>
       <div class="modal-body">
         <div class="modal-image">
-          <img id="modalImg" src="" alt="Projeto">
+          <img id="modalImg" src="" alt="Projeto" decoding="async">
         </div>
         <div class="modal-info">
           <h2 id="modalTitle"></h2>
@@ -352,7 +412,7 @@
     <div class="container">
       <h2 class="section-title">
         <span class="highlight">
-          <i class="fas fa-envelope"></i>
+          <i class="fas fa-envelope" aria-hidden="true"></i>
         </span>
         Contato
       </h2>
@@ -364,25 +424,25 @@
         <div class="contato-info">
           <div class="contato-item">
             <div class="contato-icon">
-              <img src="icons/email.svg" alt="Email" class="contato-icon-img">
+              <img src="icons/email.svg" alt="" class="contato-icon-img" width="24" height="24">
             </div>
             <div class="contato-details">
               <h3>Email</h3>
-              <p>viniciusalves.tva@gmail.com</p>
+              <p><a href="mailto:viniciusalves.tva@gmail.com" class="contato-link">viniciusalves.tva@gmail.com</a></p>
             </div>
           </div>
           <div class="contato-item">
             <div class="contato-icon">
-              <img src="icons/tel.svg" alt="Telefone" class="contato-icon-img">
+              <img src="icons/tel.svg" alt="" class="contato-icon-img" width="24" height="24">
             </div>
             <div class="contato-details">
               <h3>Telefone</h3>
-              <p>+55 (67) 99984-8668</p>
+              <p><a href="tel:+5567999848668" class="contato-link">+55 (67) 99984-8668</a></p>
             </div>
           </div>
           <div class="contato-item">
             <div class="contato-icon">
-              <img src="icons/linkedin.svg" alt="LinkedIn" class="contato-icon-img">
+              <img src="icons/linkedin.svg" alt="" class="contato-icon-img" width="24" height="24">
             </div>
             <div class="contato-details">
               <h3>LinkedIn</h3>
@@ -391,7 +451,7 @@
           </div>
           <div class="contato-item">
             <div class="contato-icon">
-              <img src="icons/github.svg" alt="GitHub" class="contato-icon-img">
+              <img src="icons/github.svg" alt="" class="contato-icon-img" width="24" height="24">
             </div>
             <div class="contato-details">
               <h3>GitHub</h3>
@@ -402,12 +462,15 @@
         
         <form class="contato-form">
           <div class="form-group">
-            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            <label for="nome" class="sr-only">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
           </div>
           <div class="form-group">
-            <input type="email" id="email" name="email" placeholder="Seu email" required>
+            <label for="email" class="sr-only">Seu email</label>
+            <input type="email" id="email" name="email" placeholder="Seu email" autocomplete="email" required>
           </div>
           <div class="form-group">
+            <label for="mensagem" class="sr-only">Sua mensagem</label>
             <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
           </div>
           <button type="submit" class="btn-primary">Enviar Mensagem</button>
@@ -416,30 +479,35 @@
     </div>
   </section>
 
+  </main>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>Tássio Alves &copy; 2025</p>
+      <p>Tássio Alves &copy; <span id="year">2026</span></p>
     </div>
   </footer>
 
   <!-- Notificação Toast -->
-  <div id="toast" class="toast">
+  <div id="toast" class="toast" role="status" aria-live="polite">
     <div class="toast-content">
       <h4 class="toast-title"></h4>
       <p class="toast-message"></p>
     </div>
   </div>
 
+  <!-- Google Analytics 4 + eventos (configure o ID em js/analytics.js) -->
+  <script src="js/analytics.js"></script>
+
   <!-- EmailJS Script -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-  
+  <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
   <!-- Scripts modulares -->
-  <script src="js/theme.js"></script>
-  <script src="js/navigation.js"></script>
-  <script src="js/projects.js"></script>
-  <script src="js/animations.js"></script>
-  <script src="js/notifications.js"></script>
-  <script src="js/form.js"></script>
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/notifications.js"></script>
+  <script defer src="js/form.js"></script>
 </body>
 </html>
